@@ -13,18 +13,23 @@ K-Work Guide는 이러한 정보 격차를 줄이기 위해 만들었습니다. 
 ## 2. 화면 소개
 
 ### 홈 화면
+<img width="1428" height="1538" alt="image" src="https://github.com/user-attachments/assets/378e3698-5271-46a6-96d1-a6687ab46994" />
+
 
 앱을 열면 가장 먼저 보이는 화면입니다. 상단 카드에서 바로 계약서 촬영을 시작할 수 있고, 아래 네 개의 카드로 공지, 자주 묻는 질문, 내 계약서 보기, AI 상담에 이동할 수 있습니다.
 
 ### 카메라 스캐너 화면
+<img width="1401" height="1522" alt="image" src="https://github.com/user-attachments/assets/3a75748a-081f-4b2d-8994-61f7df16e900" />
 
 A4 비율의 가이드라인을 보여 주어 계약서를 정확한 위치에 맞춰 찍을 수 있습니다. 여러 장을 이어서 촬영할 수 있으며, 촬영한 페이지는 하단에 썸네일로 표시됩니다.
 
 ### 페이지 확인 화면
+<img width="1200" height="2000" alt="image" src="https://github.com/user-attachments/assets/74b6cf51-cb97-4291-ab5f-9ea77d2fcffb" />
 
 촬영한 페이지를 모아 보고 잘못 찍힌 페이지를 지우는 화면입니다. 분석 시작 버튼을 누르면 텍스트 추출과 AI 분석이 진행됩니다.
 
 ### 분석 결과 화면
+<img width="1200" height="2000" alt="image" src="https://github.com/user-attachments/assets/fc1579d7-af87-4dc8-a031-5efe76617ce9" />
 
 앱의 핵심 화면으로, 세 부분으로 구성됩니다.
 
@@ -33,18 +38,22 @@ A4 비율의 가이드라인을 보여 주어 계약서를 정확한 위치에 �
 - **위험 조항**: 카드를 누르면 계약서 원문, 위험한 이유, 위험도가 펼쳐집니다.
 
 ### AI 챗봇 화면
+<img width="1438" height="1535" alt="image" src="https://github.com/user-attachments/assets/546b20a8-8a13-4e0c-81d3-8271913c9987" />
 
 노동법에 관해 묻고 답하는 상담 화면입니다. 처음 쓰는 사람도 쉽게 시작하도록 추천 질문을 제공합니다. 분석 결과 화면에서 넘어오면 해당 조항과 계약서 내용이 함께 전달되어 이어서 상담할 수 있습니다.
 
 ### 자주 묻는 질문 화면
+<img width="1429" height="1379" alt="image" src="https://github.com/user-attachments/assets/797dee07-4a09-4d60-9e12-fe525f91e297" />
 
 근로계약서 발급, 최저임금, 근로시간, 비자와 임금체불, 부당해고, 산재보험, 도움받을 수 있는 기관까지 자주 겪는 7가지 주제를 다룹니다.
 
 ### 내 계약서 보기 화면
+<img width="1200" height="2000" alt="image" src="https://github.com/user-attachments/assets/85f5124b-e8ec-4857-b8e1-9fc34ffacbd8" />
 
 이전에 촬영한 계약서를 날짜별로 확인하는 화면입니다. 저장된 계약서를 다시 분석하거나 삭제할 수 있습니다.
 
 ### 설정 화면
+<img width="1430" height="1527" alt="image" src="https://github.com/user-attachments/assets/57a83ac2-7b90-490e-8508-86a6601b62e3" />
 
 앱 언어를 한국어와 영어 중에서 선택하고, 기능별 사용 방법과 앱 정보를 확인합니다.
 
