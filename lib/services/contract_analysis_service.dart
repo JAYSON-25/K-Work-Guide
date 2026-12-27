@@ -240,7 +240,7 @@ Contract: $trimmed''';
       }) async {
     final prompt = isSalary
         ? '''Korean labor law expert.
-2025 minimum wage: 10,030 won/hour, 2,096,270 won/month (209h).
+2026 minimum wage: 10,320 won/hour, 2,156,880 won/month (209h).
 Check if these salary clauses violate minimum wage law.
 Respond in $lang. Return JSON only:
 {"clauses":[{"original_text":"","translated_text":"","risk_score":0.0,"risk_level":"danger or warning","reason":""}]}
